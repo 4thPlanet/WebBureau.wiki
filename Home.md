@@ -1,3 +1,3 @@
 Welcome to the WebBureau wiki!
 
-This wiki will be used as a basic help file, as well as store bug fixes and feature requests.
+This wiki will be used as a basic help file, describing each module so you know how to best use the system.
